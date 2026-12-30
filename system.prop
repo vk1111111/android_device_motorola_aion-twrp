@@ -1,13 +1,13 @@
-# system.prop - TWRP Recovery - Motorola Edge 40 Neo (manaus) - MT6879
+# system.prop - TWRP Recovery - Motorola Edge 2023 (aion) - MT6879
 
 # ════════════════════════════════════════════════════════════════════════
 # HARDWARE IDENTIFICATION
 # ════════════════════════════════════════════════════════════════════════
 ro.product.brand=motorola
-ro.product.device=manaus
+ro.product.device=aion
 ro.product.manufacturer=motorola
-ro.product.model=moto edge 40 neo
-ro.product.board=manaus
+ro.product.model=moto edge 2023
+ro.product.board=aion
 ro.board.platform=mt6879
 ro.hardware=mt6879
 ro.hardware.soc.manufacturer=mtk
