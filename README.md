@@ -1,6 +1,6 @@
-# Device Tree for Motorola Edge 40 Neo
+# Device Tree for Motorola Edge 2023
 
-TWRP Device Tree for the Motorola Edge 40 Neo (manaus)
+TWRP Device Tree for the Motorola Edge 2023 (aion)
 
 Basic          | Spec Sheet
 --------------:|:-------------------------
