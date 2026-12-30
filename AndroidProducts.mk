@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_manaus.mk
+    $(LOCAL_DIR)/twrp_aion.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_manaus-eng \
-    twrp_manaus-userdebug \
-    twrp_manaus-user
+    twrp_aion-eng \
+    twrp_aion-userdebug \
+    twrp_aion-user
