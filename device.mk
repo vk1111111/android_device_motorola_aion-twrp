@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LOCAL_PATH := device/motorola/manaus
-DEVICE_PATH := device/motorola/manaus
+LOCAL_PATH := device/motorola/aion
+DEVICE_PATH := device/motorola/aion
 
 # ============================================================================
 # A/B SUPPORT
