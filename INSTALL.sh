@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Automatic TWRP installation script for Motorola Edge 40 Neo
+# Automatic TWRP installation script for Motorola Edge 2023
 # Use: ./INSTALL.sh [path/vendor_boot.img]
 #
 
@@ -14,8 +14,8 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # Variables
-DEVICE_CODENAME="manaus"
-DEVICE_NAME="Motorola Edge 40 Neo"
+DEVICE_CODENAME="aion"
+DEVICE_NAME="Motorola Edge 2023"
 VENDOR_BOOT_IMG="${1:-vendor_boot.img}"
 
 # Functions
