@@ -6,8 +6,8 @@
 #
 
 # Inherit from those products. Most specific first.
-DEVICE_PATH := device/motorola/manaus
-DEVICE_CODENAME := manaus
+DEVICE_PATH := device/motorola/aion
+DEVICE_CODENAME := aion
 
 
 # Inherit from those products. Most specific first.
@@ -21,15 +21,15 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/gsi_keys.mk)
 $(call inherit-product, vendor/twrp/config/common.mk)
 
 # Device specific configs.
-$(call inherit-product, device/motorola/manaus/device.mk)
+$(call inherit-product, device/motorola/aion/device.mk)
 
 
 # Device identifier - It MUST match the file name
-PRODUCT_DEVICE := manaus
-PRODUCT_NAME := twrp_manaus
+PRODUCT_DEVICE := aion
+PRODUCT_NAME := twrp_aion
 PRODUCT_BRAND := motorola
-PRODUCT_MODEL := motorola edge 40 neo
+PRODUCT_MODEL := motorola edge 2023
 PRODUCT_MANUFACTURER := motorola
 
 # OTA assert
-TARGET_OTA_ASSERT_DEVICE := manaus,manaus_g,edge40neo
+TARGET_OTA_ASSERT_DEVICE := aion,aion_g,edge2023
