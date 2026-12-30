@@ -5,14 +5,14 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 BUILD_BROKEN_DUP_RULES := true
-DEVICE_PATH := device/motorola/manaus
+DEVICE_PATH := device/motorola/aion
 
 # ============================================================================
 # BASIC
 # ============================================================================
 ALLOW_MISSING_DEPENDENCIES := true
 
-TARGET_BOOTLOADER_BOARD_NAME := manaus
+TARGET_BOOTLOADER_BOARD_NAME := aion
 TARGET_NO_BOOTLOADER := true
 TARGET_USES_UEFI := true
 
