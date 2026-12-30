@@ -1,4 +1,4 @@
-# Build Instructions - TWRP for Motorola Edge 40 Neo
+# Build Instructions - TWRP for Motorola Edge 2023
 
 ## Quick Summary
 
@@ -23,16 +23,16 @@ repo sync -c --force-sync --no-tags --no-clone-bundle -j$(nproc --all)
 
 # 4. Add device tree
 mkdir -p device/motorola
-cp -r /path/to/this/device/tree device/motorola/manaus
+cp -r /path/to/this/device/tree device/motorola/aion
 
 # 5. Build
 source build/envsetup.sh
-lunch twrp_manaus-eng
+lunch twrp_aion-eng
 mka vendorbootimage -j$(nproc --all)
 
 # 6. Output files
-# out/target/product/manaus/vendor_boot.img
-# out/target/product/manaus/recovery.img
+# out/target/product/aion/vendor_boot.img
+# out/target/product/aion/recovery.img
 ```
 
 ## Kernel Preparation (Important!)
@@ -44,16 +44,16 @@ Before building, you need the kernel files:
 ```bash
 # Extract kernel from original boot.img
 magiskboot unpack boot.img
-# Copy: kernel -> device/motorola/manaus/prebuilt/Image
-# Copy: dtb -> device/motorola/manaus/prebuilt/dtb.img
+# Copy: kernel -> device/motorola/aion/prebuilt/Image
+# Copy: dtb -> device/motorola/aion/prebuilt/dtb.img
 
 # Extract dtbo from original dtbo.img
-# Copy: dtbo -> device/motorola/manaus/prebuilt/dtbo.img
+# Copy: dtbo -> device/motorola/aion/prebuilt/dtbo.img
 ```
 
 ### 2. Or use a prebuilt kernel
 
-Download a kernel compatible with the Edge 40 Neo and place it in:
+Download a kernel compatible with the Edge 2023 and place it in:
 - `prebuilt/Image` - Kernel Image
 - `prebuilt/dtb.img` - Device Tree Blob
 - `prebuilt/dtbo.img` - Device Tree Blob Overlay
@@ -63,7 +63,7 @@ Download a kernel compatible with the Edge 40 Neo and place it in:
 ### Full build
 ```bash
 source build/envsetup.sh
-lunch twrp_manaus-eng
+lunch twrp_aion-eng
 mka vendorbootimage -j8
 ```
 
@@ -94,13 +94,13 @@ mka recoveryimage -j8
 ### Error: "Cannot find kernel config"
 ```bash
 # Check that TARGET_PREBUILT_KERNEL points to an existing file
-ls -la device/motorola/manaus/prebuilt/Image
+ls -la device/motorola/aion/prebuilt/Image
 ```
 
 ### Error: "DTB not found"
 ```bash
 # Check that the DTB exists
-ls -la device/motorola/manaus/prebuilt/dtb.img
+ls -la device/motorola/aion/prebuilt/dtb.img
 ```
 
 ### Error: "Out of memory"
@@ -121,11 +121,11 @@ After building, check the files:
 
 ```bash
 # Check vendor_boot.img
-ls -lh out/target/product/manaus/vendor_boot.img
-file out/target/product/manaus/vendor_boot.img
+ls -lh out/target/product/aion/vendor_boot.img
+file out/target/product/aion/vendor_boot.img
 
 # Extract and check contents
-cd out/target/product/manaus
+cd out/target/product/aion
 magiskboot unpack vendor_boot.img
 ls -la
 
@@ -142,7 +142,7 @@ cpio -ivt < ../ramdisk.cpio 2>/dev/null | head -20
 adb reboot bootloader
 
 # Flash vendor_boot
-fastboot flash vendor_boot out/target/product/manaus/vendor_boot.img
+fastboot flash vendor_boot out/target/product/aion/vendor_boot.img
 
 # Reboot into recovery
 fastboot reboot recovery
