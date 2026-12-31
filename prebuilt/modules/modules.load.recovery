@@ -39,6 +39,7 @@ mtk-spmi-pmic.ko
 spmi-mtk-pmif.ko
 mt6315-regulator.ko
 mt6363-regulator.ko
+sgm62110-regulator.ko
 wl2864c-regulator.ko
 mtk-vmm-spm.ko
 mtk-scpsys.ko
@@ -68,9 +69,7 @@ mtk-mml.ko
 mtk-mml-mt6879.ko
 mtk_panel_ext.ko
 dsi-panel-mot-tianma-vtdr6115-655-fhdp-dphy-vdo-144hz.ko
-dsi-panel-mot-csot-vtdr6115-655-fhdp-dphy-vdo-144hz-c7.ko
-dsi-panel-mot-tm-vtdr6115-655-fhdp-dphy-vdo-144hz-u8.ko
-dsi-panel-mot-boe-nt37701a-655-fhdp-cmd-144hz.ko
+dsi-panel-mot-csot-vtdr6115-655-fhdp-dphy-vdo-144hz.ko
 dsi-panel-mot-dummy-vdo-60hz.ko
 mediatek-drm.ko
 aee_rs.ko
@@ -140,7 +139,6 @@ mtk_pep.ko
 mtk_pep50.ko
 mtk_charger_framework.ko
 rt_pd_manager.ko
-mt6375-battery.ko
 mtk-socinfo.ko
 pwm-mtk-disp.ko
 leds-mtk.ko
@@ -182,10 +180,3 @@ load_track.ko
 sec.ko
 cache-parity.ko
 emi-mpu-hook-v1.ko
-mmi_relay.ko
-sensors_class.ko
-mmi_info.ko
-touchscreen_mmi.ko
-goodix_brl_mmi.ko
-focaltech_v3.ko
-goodix_mtk_fod.ko

@@ -1,6 +1,4 @@
 # Aliases extracted from modules themselves.
-alias of:N*T*Cboe,nt37701a,cmd,144hz dsi_panel_mot_boe_nt37701a_655_fhdp_cmd_144hz
-alias of:N*T*Cboe,nt37701a,cmd,144hzC* dsi_panel_mot_boe_nt37701a_655_fhdp_cmd_144hz
 alias of:N*T*Cmediatek,mt2701-u3phy phy_mtk_tphy
 alias of:N*T*Cmediatek,mt2701-u3phyC* phy_mtk_tphy
 alias of:N*T*Cmediatek,mt2712-u3phy phy_mtk_tphy
@@ -25,8 +23,6 @@ alias of:N*T*Cmediatek,mt6358-keys mtk_pmic_keys
 alias of:N*T*Cmediatek,mt6358-keysC* mtk_pmic_keys
 alias of:N*T*Cmediatek,mt6357-keys mtk_pmic_keys
 alias of:N*T*Cmediatek,mt6357-keysC* mtk_pmic_keys
-alias of:N*T*Ccsot,vtdr6115,vdo,144hz,c7 dsi_panel_mot_csot_vtdr6115_655_fhdp_dphy_vdo_144hz_c7
-alias of:N*T*Ccsot,vtdr6115,vdo,144hz,c7C* dsi_panel_mot_csot_vtdr6115_655_fhdp_dphy_vdo_144hz_c7
 alias of:N*T*Cmediatek,mt6323 mtk_pmic_wrap
 alias of:N*T*Cmediatek,mt6323C* mtk_pmic_wrap
 alias of:N*T*Cmediatek,mt6351 mtk_pmic_wrap
@@ -142,8 +138,11 @@ alias of:N*T*Cmediatek,mt6983-spmiC* spmi_mtk_pmif
 alias of:N*T*Cmoto,charger,wlc moto_wlc_alg
 alias of:N*T*Cmoto,charger,wlcC* moto_wlc_alg
 alias i2c:wl2864c wl2864c_regulator
+alias of:N*T*Ccsot,vtdr6115,vdo,144hz dsi_panel_mot_csot_vtdr6115_655_fhdp_dphy_vdo_144hz
+alias of:N*T*Ccsot,vtdr6115,vdo,144hzC* dsi_panel_mot_csot_vtdr6115_655_fhdp_dphy_vdo_144hz
 alias of:N*T*Cmediatek,mtk_ctd mtk_chg_type_det
 alias of:N*T*Cmediatek,mtk_ctdC* mtk_chg_type_det
+alias i2c:sgm62110 sgm62110_regulator
 alias of:N*T*Cmediatek,charger,pe2 mtk_pep20
 alias of:N*T*Cmediatek,charger,pe2C* mtk_pep20
 alias of:N*T*Cmediatek,mt2701-disp-pwm pwm_mtk_disp
@@ -233,8 +232,6 @@ alias of:N*T*Cmediatek,srclken-rc clkbuf
 alias of:N*T*Cmediatek,srclken-rcC* clkbuf
 alias of:N*T*Cmediatek,mt6375-adc mt6375_adc
 alias of:N*T*Cmediatek,mt6375-adcC* mt6375_adc
-alias of:N*T*Ctianma,vtdr6115,vdo,144hz,u8 dsi_panel_mot_tm_vtdr6115_655_fhdp_dphy_vdo_144hz_u8
-alias of:N*T*Ctianma,vtdr6115,vdo,144hz,u8C* dsi_panel_mot_tm_vtdr6115_655_fhdp_dphy_vdo_144hz_u8
 alias of:N*T*Cmediatek,extcon-usb extcon_mtk_usb
 alias of:N*T*Cmediatek,extcon-usbC* extcon_mtk_usb
 alias of:N*T*Cmediatek,common-emislb emi_slb
@@ -260,8 +257,6 @@ alias of:N*T*Ctianma,vtdr6115,vdo,144hz dsi_panel_mot_tianma_vtdr6115_655_fhdp_d
 alias of:N*T*Ctianma,vtdr6115,vdo,144hzC* dsi_panel_mot_tianma_vtdr6115_655_fhdp_dphy_vdo_144hz
 alias of:N*T*Cmediatek,scpsys-disable-unused mtk_pm_domain_disable_unused
 alias of:N*T*Cmediatek,scpsys-disable-unusedC* mtk_pm_domain_disable_unused
-alias of:N*T*Cmediatek,mt6375-gauge mt6375_battery
-alias of:N*T*Cmediatek,mt6375-gaugeC* mt6375_battery
 alias platform:mt6368-regulator mt6368_regulator
 alias of:N*T*Cmediatek,pbm mtk_pbm
 alias of:N*T*Cmediatek,pbmC* mtk_pbm
@@ -1017,16 +1012,16 @@ alias of:N*T*Cmediatek,mt6855-mdpm mtk_mdpm
 alias of:N*T*Cmediatek,mt6855-mdpmC* mtk_mdpm
 alias of:N*T*Cmediatek,mt6789-mdpm mtk_mdpm
 alias of:N*T*Cmediatek,mt6789-mdpmC* mtk_mdpm
-alias spi:goodix_ts goodix_brl_mmi
-alias spi:gt9916 goodix_brl_mmi
-alias spi:gt9916S goodix_brl_mmi
+alias platform:mmi_relay mmi_relay
+alias of:N*T*Cmmi,sys-relay mmi_relay
+alias of:N*T*Cmmi,sys-relayC* mmi_relay
+alias of:N*T*Cfocaltech,fts focaltech_v3
+alias of:N*T*Cfocaltech,ftsC* focaltech_v3
+alias of:N*T*Cgoodix,gt9897 goodix_brl_mmi
+alias of:N*T*Cgoodix,gt9897C* goodix_brl_mmi
+alias of:N*T*Cgoodix,gt9966 goodix_brl_mmi
+alias of:N*T*Cgoodix,gt9966C* goodix_brl_mmi
 alias of:N*T*Cgoodix,gt9916 goodix_brl_mmi
 alias of:N*T*Cgoodix,gt9916C* goodix_brl_mmi
 alias i2c:goodix_ts goodix_brl_mmi
 alias platform:goodix_ts goodix_brl_mmi
-alias spi:fts focaltech_v3
-alias of:N*T*Cfocaltech,fts focaltech_v3
-alias spi:gf_spi goodix_mtk_fod
-alias of:N*T*Cgoodix,goodix-fp goodix_mtk_fod
-alias i2c:focaltech focaltech_v3
-alias of:N*T*Cfocaltech,focaltech focaltech_v3
